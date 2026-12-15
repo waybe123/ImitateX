@@ -1,0 +1,1 @@
+Run on loopback only. Use trusted local inputs. Report vulnerabilities privately to the maintainer via GitHub.

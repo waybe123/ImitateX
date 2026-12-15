@@ -1,0 +1,1 @@
+Install editable with pytest and ruff. Run ruff check and pytest before submission. Include seeded regression tests.
